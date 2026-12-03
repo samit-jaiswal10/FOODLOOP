@@ -1,0 +1,408 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Food | FOODLOOP</title>
+
+    <link rel="stylesheet" href="explore.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <a href="index.html" class="logo">
+            <span class="logo-icon">♻</span>
+            <span>Food<span class="green">Loop</span></span>
+        </a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#explore" class="active">Explore Food</a>
+            <a href="#about">Our Mission</a>
+        </nav>
+
+        <a href="index.html#contact" class="nav-cta">
+            Join FoodLoop →
+        </a>
+
+    </header>
+
+
+    <!-- HERO -->
+    <section class="explore-hero">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">✳ FOOD RESCUE MARKETPLACE</span>
+
+            <h1>
+                Good Food Deserves<br>
+                <span>Another Chance.</span>
+            </h1>
+
+            <p>
+                Discover surplus food around you.
+                Rescue fresh meals and become a part
+                of a zero-waste community.
+            </p>
+
+            <a href="#explore" class="hero-btn">
+                Explore Available Food ↓
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1000&q=85"
+                alt="Fresh healthy food">
+        </div>
+
+    </section>
+
+
+    <!-- IMPACT STATS -->
+    <section class="stats">
+
+        <div class="stat">
+            <h2>120+</h2>
+            <p>Food Listings</p>
+        </div>
+
+        <div class="stat">
+            <h2>850+</h2>
+            <p>Meals Rescued</p>
+        </div>
+
+        <div class="stat">
+            <h2>35+</h2>
+            <p>Food Partners</p>
+        </div>
+
+        <div class="stat">
+            <h2>Zero</h2>
+            <p>Waste Vision</p>
+        </div>
+
+    </section>
+
+
+    <!-- EXPLORE FOOD -->
+    <main class="explore-section" id="explore">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="eyebrow">DISCOVER & RESCUE</span>
+                <h2>Available <span>Food.</span></h2>
+                <p>Find surplus food waiting for a second chance.</p>
+            </div>
+
+            <span class="live-status">
+                <span></span> Demo Listings
+            </span>
+
+        </div>
+
+
+        <!-- SEARCH -->
+        <div class="search-container">
+
+            <span class="search-icon">⌕</span>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search food, restaurant or location..."
+            >
+
+            <button id="searchBtn">Search</button>
+
+        </div>
+
+
+        <!-- FILTERS -->
+        <div class="filter-area">
+
+            <div class="categories">
+
+                <button class="filter-btn active" data-category="all">
+                    All Food
+                </button>
+
+                <button class="filter-btn" data-category="meals">
+                    🍱 Meals
+                </button>
+
+                <button class="filter-btn" data-category="bakery">
+                    🥐 Bakery
+                </button>
+
+                <button class="filter-btn" data-category="fruits">
+                    🍎 Fruits
+                </button>
+
+                <button class="filter-btn" data-category="vegetables">
+                    🥦 Vegetables
+                </button>
+
+            </div>
+
+            <select id="sortSelect">
+                <option value="default">Sort: Recommended</option>
+                <option value="quantity">Highest Quantity</option>
+            </select>
+
+        </div>
+
+
+        <!-- FOOD CARDS -->
+        <div class="food-grid" id="foodGrid">
+
+            <!-- CARD 1 -->
+            <article class="food-card" data-category="meals" data-quantity="40">
+
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=800&q=85" alt="Fresh rice meal">
+                    <span class="food-badge">Fresh Meals</span>
+                </div>
+
+                <div class="food-details">
+
+                    <div class="food-top">
+                        <span class="category-label">MEALS</span>
+                        <span class="availability">Available</span>
+                    </div>
+
+                    <h3>Fresh Veg Thali</h3>
+
+                    <p class="provider">📍 Green Kitchen</p>
+
+                    <div class="food-info">
+                        <span>🍱 40 Meals</span>
+                        <span>⏰ 2:00 PM</span>
+                    </div>
+
+                    <div class="food-footer">
+                        <div>
+                            <small>Pickup deadline</small>
+                            <strong>Today, 2 PM</strong>
+                        </div>
+
+                        <button class="rescue-btn"
+                            data-food="Fresh Veg Thali">
+                            Rescue →
+                        </button>
+                    </div>
+
+                </div>
+            </article>
+
+
+            <!-- CARD 2 -->
+            <article class="food-card" data-category="bakery" data-quantity="25">
+
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=85" alt="Fresh bakery bread">
+                    <span class="food-badge">Bakery</span>
+                </div>
+
+                <div class="food-details">
+
+                    <div class="food-top">
+                        <span class="category-label">BAKERY</span>
+                        <span class="availability">Available</span>
+                    </div>
+
+                    <h3>Fresh Bread & Buns</h3>
+
+                    <p class="provider">📍 Daily Bake House</p>
+
+                    <div class="food-info">
+                        <span>🥐 25 Packs</span>
+                        <span>⏰ 4:00 PM</span>
+                    </div>
+
+                    <div class="food-footer">
+                        <div>
+                            <small>Pickup deadline</small>
+                            <strong>Today, 4 PM</strong>
+                        </div>
+
+                        <button class="rescue-btn"
+                            data-food="Fresh Bread & Buns">
+                            Rescue →
+                        </button>
+                    </div>
+
+                </div>
+            </article>
+
+
+            <!-- CARD 3 -->
+            <article class="food-card" data-category="fruits" data-quantity="30">
+
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=800&q=85" alt="Fresh fruits">
+                    <span class="food-badge">Fresh Fruits</span>
+                </div>
+
+                <div class="food-details">
+
+                    <div class="food-top">
+                        <span class="category-label">FRUITS</span>
+                        <span class="availability">Available</span>
+                    </div>
+
+                    <h3>Seasonal Fruit Basket</h3>
+
+                    <p class="provider">📍 Nature Fresh Store</p>
+
+                    <div class="food-info">
+                        <span>🍎 30 Baskets</span>
+                        <span>⏰ 5:00 PM</span>
+                    </div>
+
+                    <div class="food-footer">
+                        <div>
+                            <small>Pickup deadline</small>
+                            <strong>Today, 5 PM</strong>
+                        </div>
+
+                        <button class="rescue-btn"
+                            data-food="Seasonal Fruit Basket">
+                            Rescue →
+                        </button>
+                    </div>
+
+                </div>
+            </article>
+
+
+            <!-- CARD 4 -->
+            <article class="food-card" data-category="vegetables" data-quantity="50">
+
+                <div class="food-image">
+                    <img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=800&q=85" alt="Fresh vegetables">
+                    <span class="food-badge">Vegetables</span>
+                </div>
+
+                <div class="food-details">
+
+                    <div class="food-top">
+                        <span class="category-label">VEGETABLES</span>
+                        <span class="availability">Available</span>
+                    </div>
+
+                    <h3>Fresh Vegetable Pack</h3>
+
+                    <p class="provider">📍 Organic Basket</p>
+
+                    <div class="food-info">
+                        <span>🥦 50 Packs</span>
+                        <span>⏰ 3:00 PM</span>
+                    </div>
+
+                    <div class="food-footer">
+                        <div>
+                            <small>Pickup deadline</small>
+                            <strong>Today, 3 PM</strong>
+                        </div>
+
+                        <button class="rescue-btn"
+                            data-food="Fresh Vegetable Pack">
+                            Rescue →
+                        </button>
+                    </div>
+
+                </div>
+            </article>
+
+        </div>
+
+
+        <div class="no-results" id="noResults">
+            <h3>No food found!</h3>
+            <p>Try another search or category.</p>
+        </div>
+
+    </main>
+
+
+    <!-- MISSION -->
+    <section class="mission" id="about">
+
+        <span class="eyebrow">SMALL ACTION. BIG IMPACT.</span>
+
+        <h2>
+            Don't Let Good Food<br>
+            <span>Go To Waste.</span>
+        </h2>
+
+        <p>
+            Every rescued meal represents an opportunity
+            to reduce food waste and support communities.
+        </p>
+
+        <a href="index.html" class="mission-btn">
+            Discover Our Mission →
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>FOOD<span>LOOP.</span></h2>
+
+        <p>Save Food. Feed Hope.</p>
+
+        <small>
+            A Student Innovation Project | Innovation Carnival 3.0
+        </small>
+
+    </footer>
+
+
+    <!-- RESCUE MODAL -->
+    <div class="modal" id="rescueModal">
+
+        <div class="modal-content">
+
+            <button class="close-modal" id="closeModal">×</button>
+
+            <div class="modal-icon">♻</div>
+
+            <h2>Ready to Rescue?</h2>
+
+            <p id="selectedFood"></p>
+
+            <p class="modal-note">
+                This is a demo interaction. No real food reservation
+                or pickup has been created.
+            </p>
+
+            <button class="confirm-btn" id="confirmRescue">
+                Confirm Demo Rescue
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="explore.js"></script>
+
+</body>
+</html>

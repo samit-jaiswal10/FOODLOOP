@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOODLOOP | Receiver Dashboard</title>
+    <link rel="stylesheet" href="receiver.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div class="brand">
+            <h2>FOODLOOP</h2>
+            <p>Zero Waste. Infinite Impact.</p>
+        </div>
+
+        <nav>
+            <a href="#dashboard" class="active">Dashboard</a>
+            <a href="#my-requests">My Rescue Requests</a>
+            <a href="explore.html">Explore Food</a>
+            <a href="index.html">Home</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Making every meal count ❤️</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <span class="eyebrow">RECEIVER CENTER</span>
+                <h1>Receiver Dashboard</h1>
+                <p>Track your food rescue requests</p>
+            </div>
+            <div class="account">Receiver Account</div>
+        </header>
+
+        <section id="dashboard">
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <p>Total Requests</p>
+                    <h2 id="totalRequests">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Pending</p>
+                    <h2 id="pendingRequests">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Approved</p>
+                    <h2 id="approvedRequests">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Completed</p>
+                    <h2 id="completedRequests">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Rejected</p>
+                    <h2 id="rejectedRequests">0</h2>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="requests-section" id="my-requests">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">YOUR ACTIVITY</span>
+                    <h2>My Rescue Requests</h2>
+                    <p>Keep track of the food you requested</p>
+                </div>
+
+                <a href="explore.html" class="explore-btn">+ Explore Food</a>
+            </div>
+
+            <div id="rescueRequestList" class="request-grid">
+                <p class="loading-message">Loading your requests...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="receiver.js"></script>
+</body>
+</html>
+

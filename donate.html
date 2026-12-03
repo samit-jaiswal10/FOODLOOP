@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FOODLOOP | Donate Food</title>
+    <link rel="stylesheet" href="donate.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>🥗 FOODLOOP</h2>
+        <p class="tagline">Zero Waste. Infinite Impact.</p>
+
+        <nav>
+            <a href="#" class="active">📊 Dashboard</a>
+            <a href="#add-food">🍱 Add Food</a>
+            <a href="#listings">📦 My Listings</a>
+            <a href="#rescue-requests">🚀 Rescue Requests</a>
+            <a href="#impact-analytics">📈 Impact Analytics</a>
+            <a href="index.html">🏠 Home</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            Making every meal count ❤️
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header>
+            <div>
+                <p class="welcome">DONATION CENTER</p>
+                <h1>Food Dashboard</h1>
+                <p>Manage your surplus food and make a difference.</p>
+            </div>
+            <span class="profile">Donor Account</span>
+        </header>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <p>Total Donations</p>
+                <h2 id="totalDonations">0</h2>
+                <span>Food listings added</span>
+            </div>
+
+            <div class="stat-card">
+                <p>Food Quantity</p>
+                <h2 id="totalQuantity">0 kg</h2>
+                <span>Total food listed</span>
+            </div>
+
+            <div class="stat-card">
+                <p>Active Listings</p>
+                <h2 id="activeListings">0</h2>
+                <span>Available for rescue</span>
+            </div>
+
+        </section>
+
+        <section class="donation-section" id="add-food">
+
+            <div class="section-heading">
+                <div>
+                    <p class="welcome">CONTRIBUTE TO CHANGE</p>
+                    <h2>Donate Surplus Food</h2>
+                    <p>Share extra food instead of wasting it.</p>
+                </div>
+            </div>
+
+            <form id="donationForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Food Name</label>
+                        <input type="text" id="foodName"
+                        placeholder="e.g. Fresh Vegetable Rice" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Food Category</label>
+                        <select id="foodCategory" required>
+                            <option value="">Select Category</option>
+                            <option>Cooked Food</option>
+                            <option>Bakery</option>
+                            <option>Fruits & Vegetables</option>
+                            <option>Dairy Products</option>
+                            <option>Packaged Food</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Quantity (KG)</label>
+                        <input type="number" id="foodQuantity"
+                        min="0.1" step="0.1" placeholder="e.g. 5" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Pickup Deadline</label>
+                        <input type="datetime-local" id="pickupTime" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label>Pickup Location</label>
+                        <input type="text" id="foodLocation"
+                        placeholder="Enter complete pickup address" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label>Additional Details</label>
+                        <textarea id="foodDescription"
+                        placeholder="Food condition, preparation time, storage details..."></textarea>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    + Publish Food Donation
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="listings-section" id="listings">
+            <div class="section-heading">
+                <div>
+                    <p class="welcome">YOUR CONTRIBUTION</p>
+                    <h2>My Food Listings</h2>
+                </div>
+            </div>
+
+            <div id="foodListings" class="food-listings">
+                <p class="empty-message">
+                    No donations yet. Start by adding your first food listing!
+                </p>
+            </div>
+        </section>
+
+        <!-- RESCUE REQUEST MANAGEMENT -->
+
+        <section class="listings-section" id="rescue-requests">
+
+          <div class="section-heading">
+             <p class="welcome">MANAGE FOOD RESCUES</p>
+             <h2>Rescue Requests</h2>
+             <p>Manage incoming food rescue requests.</p>
+          </div>
+
+          <div class="request-stats">
+
+              <div class="request-stat">
+                <h3 id="pendingRequests">0</h3>
+                <p>Pending Requests</p>
+              </div>
+
+              <div class="request-stat">
+                <h3 id="approvedRequests">0</h3>
+                <p>Approved Requests</p>
+              </div>
+
+             <div class="request-stat">
+               <h3 id="completedRequests">0</h3>
+               <p>Completed Rescues</p>
+             </div>
+
+          </div>
+
+         <div id="rescueRequestList" class="request-grid">
+
+           <p class="empty-message">
+              No rescue requests received yet.
+           </p>
+
+         </div>
+
+      </section>
+
+            <!-- FOODLOOP IMPACT ANALYTICS -->
+
+      <section class="listings-section" id="impact-analytics">
+
+           <div class="section-heading">
+               <p class="welcome">OUR ENVIRONMENTAL IMPACT</p>
+               <h2>Impact Analytics</h2>
+               <p>See how much food we have rescued together.</p>
+            </div>
+
+            <div class="request-stats">
+
+               <div class="request-stat">
+                <h3 id="rescuedWeight">0 kg</h3>
+                <p>Total Food Rescued</p>
+              </div>
+   
+              <div class="request-stat">
+                 <h3 id="successfulRescues">0</h3>
+                 <p>Successful Rescues</p>
+             </div>
+
+             <div class="request-stat">
+                <h3 id="activeFoodCount">0</h3>
+              <p>Active Listings</p>
+          </div>
+
+         </div>
+
+         <div class="analytics-chart-card">
+
+            <h3>Monthly Rescue Analytics</h3>
+
+           <p>Completed food rescues by month</p>
+
+            <div id="monthlyAnalytics" class="monthly-chart">
+            Loading analytics...
+            </div>
+
+        </div>
+
+      </section>
+
+
+
+    </main>
+
+    <script src="donate.js"></script>
+</body>
+</html>  
