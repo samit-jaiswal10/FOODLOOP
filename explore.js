@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5050";
+const API_URL = "https://foodloop-pcvk.onrender.com";
 
 const searchInput = document.getElementById("searchInput");
 const searchBtn = document.getElementById("searchBtn");

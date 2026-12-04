@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5050/api/auth";
+const API_URL = "https://foodloop-pcvk.onrender.com/api/auth";
 
 const loginForm = document.getElementById("loginForm");
 const authMessage = document.getElementById("authMessage");

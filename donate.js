@@ -3,7 +3,7 @@
 // FOODLOOP - DONOR DASHBOARD (BACKEND CONNECTED)
 // ==========================================
 
-const API_URL = "http://localhost:5050";
+const API_URL = "https://foodloop-pcvk.onrender.com";
 
 const token = localStorage.getItem("foodloopToken");
 const user = JSON.parse(localStorage.getItem("foodloopUser") || "null");
